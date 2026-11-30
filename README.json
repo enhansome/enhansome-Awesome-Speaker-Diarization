@@ -104,11 +104,11 @@
                 "id": 569959091,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T23:08:28Z",
-                "open_issues": 72,
+                "last_commit": "2026-11-30T17:12:37Z",
+                "open_issues": 75,
                 "owner": "modelscope",
                 "repo": "FunASR",
-                "stars": 21163,
+                "stars": 21179,
                 "topics": [
                   "asr",
                   "audio",
@@ -511,11 +511,11 @@
                 "id": 569959091,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T23:08:28Z",
-                "open_issues": 72,
+                "last_commit": "2026-11-30T17:12:37Z",
+                "open_issues": 75,
                 "owner": "modelscope",
                 "repo": "FunASR",
-                "stars": 21163,
+                "stars": 21179,
                 "topics": [
                   "asr",
                   "audio",
@@ -739,7 +739,7 @@
                 "open_issues": 55,
                 "owner": "juanmc2005",
                 "repo": "diart",
-                "stars": 2045,
+                "stars": 2046,
                 "topics": [
                   "deep-learning",
                   "real-time",
@@ -809,7 +809,7 @@
                 "open_issues": 45,
                 "owner": "pyannote",
                 "repo": "pyannote-audio",
-                "stars": 10850,
+                "stars": 10857,
                 "topics": [
                   "overlapped-speech-detection",
                   "pretrained-models",
@@ -877,7 +877,7 @@
                 "open_issues": 45,
                 "owner": "pyannote",
                 "repo": "pyannote-audio",
-                "stars": 10850,
+                "stars": 10857,
                 "topics": [
                   "overlapped-speech-detection",
                   "pretrained-models",
@@ -910,7 +910,7 @@
                 "open_issues": 45,
                 "owner": "pyannote",
                 "repo": "pyannote-audio",
-                "stars": 10850,
+                "stars": 10857,
                 "topics": [
                   "overlapped-speech-detection",
                   "pretrained-models",
@@ -1156,8 +1156,8 @@
                 "id": 200722670,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T13:50:14Z",
-                "open_issues": 456,
+                "last_commit": "2026-11-30T19:42:03Z",
+                "open_issues": 453,
                 "owner": "NVIDIA-NeMo",
                 "repo": "Speech",
                 "stars": 18798,
@@ -1397,7 +1397,7 @@
                 "open_issues": 3,
                 "owner": "modelscope",
                 "repo": "3D-Speaker",
-                "stars": 3230,
+                "stars": 3231,
                 "topics": [
                   "3d-speaker",
                   "campplus",
@@ -1797,7 +1797,7 @@
                 "open_issues": 5,
                 "owner": "BUTSpeechFIT",
                 "repo": "DiariZen",
-                "stars": 575,
+                "stars": 580,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:15.791Z"
@@ -1818,7 +1818,7 @@
                 "open_issues": 5,
                 "owner": "BUTSpeechFIT",
                 "repo": "DiariZen",
-                "stars": 575,
+                "stars": 580,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:15.791Z"
@@ -1886,7 +1886,7 @@
             "open_issues": 27,
             "owner": "jim-schwoebel",
             "repo": "voice_datasets",
-            "stars": 2247,
+            "stars": 2248,
             "topics": [
               "audio-dataset",
               "audio-datasets",
@@ -1926,7 +1926,7 @@
             "open_issues": 12,
             "owner": "wq2012",
             "repo": "awesome-diarization",
-            "stars": 1916,
+            "stars": 1917,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1944,7 +1944,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:09:38.922Z",
+    "last_updated": "2026-11-30T20:07:57.602Z",
     "original_repository_info": {
       "archived": false,
       "description": "Some comprehensive papers about speaker diarization",
