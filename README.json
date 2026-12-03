@@ -104,11 +104,11 @@
                 "id": 569959091,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-02T04:15:11Z",
-                "open_issues": 69,
+                "last_commit": "2026-12-02T09:12:26Z",
+                "open_issues": 71,
                 "owner": "modelscope",
                 "repo": "FunASR",
-                "stars": 21193,
+                "stars": 21205,
                 "topics": [
                   "asr",
                   "audio",
@@ -336,7 +336,7 @@
                 "open_issues": 23,
                 "owner": "hitachi-speech",
                 "repo": "EEND",
-                "stars": 441,
+                "stars": 440,
                 "topics": [
                   "chainer",
                   "deep-learning",
@@ -511,11 +511,11 @@
                 "id": 569959091,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-02T04:15:11Z",
-                "open_issues": 69,
+                "last_commit": "2026-12-02T09:12:26Z",
+                "open_issues": 71,
                 "owner": "modelscope",
                 "repo": "FunASR",
-                "stars": 21193,
+                "stars": 21205,
                 "topics": [
                   "asr",
                   "audio",
@@ -653,7 +653,7 @@
                 "open_issues": 9,
                 "owner": "Audio-WestlakeU",
                 "repo": "FS-EEND",
-                "stars": 194,
+                "stars": 195,
                 "topics": [
                   "end-to-end",
                   "frame-wise",
@@ -682,7 +682,7 @@
                 "open_issues": 9,
                 "owner": "Audio-WestlakeU",
                 "repo": "FS-EEND",
-                "stars": 194,
+                "stars": 195,
                 "topics": [
                   "end-to-end",
                   "frame-wise",
@@ -805,11 +805,11 @@
                 "id": 53344691,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2026-11-30T21:36:36Z",
+                "last_commit": "2026-12-03T07:57:58Z",
                 "open_issues": 44,
                 "owner": "pyannote",
                 "repo": "pyannote-audio",
-                "stars": 10861,
+                "stars": 10863,
                 "topics": [
                   "overlapped-speech-detection",
                   "pretrained-models",
@@ -873,11 +873,11 @@
                 "id": 53344691,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2026-11-30T21:36:36Z",
+                "last_commit": "2026-12-03T07:57:58Z",
                 "open_issues": 44,
                 "owner": "pyannote",
                 "repo": "pyannote-audio",
-                "stars": 10861,
+                "stars": 10863,
                 "topics": [
                   "overlapped-speech-detection",
                   "pretrained-models",
@@ -906,11 +906,11 @@
                 "id": 53344691,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2026-11-30T21:36:36Z",
+                "last_commit": "2026-12-03T07:57:58Z",
                 "open_issues": 44,
                 "owner": "pyannote",
                 "repo": "pyannote-audio",
-                "stars": 10861,
+                "stars": 10863,
                 "topics": [
                   "overlapped-speech-detection",
                   "pretrained-models",
@@ -950,7 +950,7 @@
                 "open_issues": 12,
                 "owner": "google",
                 "repo": "uis-rnn",
-                "stars": 1588,
+                "stars": 1587,
                 "topics": [
                   "clustering",
                   "machine-learning",
@@ -986,7 +986,7 @@
                 "open_issues": 1,
                 "owner": "tango4j",
                 "repo": "Auto-Tuning-Spectral-Clustering",
-                "stars": 126,
+                "stars": 125,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:15.791Z"
@@ -1072,7 +1072,7 @@
                     "open_issues": 1,
                     "owner": "BUTSpeechFIT",
                     "repo": "VBx",
-                    "stars": 291,
+                    "stars": 289,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:23:15.791Z"
@@ -1156,11 +1156,11 @@
                 "id": 200722670,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T04:01:10Z",
-                "open_issues": 440,
+                "last_commit": "2026-12-03T08:41:00Z",
+                "open_issues": 437,
                 "owner": "NVIDIA-NeMo",
                 "repo": "Speech",
-                "stars": 18805,
+                "stars": 18810,
                 "topics": [
                   "asr",
                   "deeplearning",
@@ -1261,7 +1261,7 @@
                 "open_issues": 1,
                 "owner": "google",
                 "repo": "speaker-id",
-                "stars": 466,
+                "stars": 465,
                 "topics": [
                   "source-separation",
                   "speaker-diarization",
@@ -1301,7 +1301,7 @@
                 "open_issues": 1,
                 "owner": "google",
                 "repo": "speaker-id",
-                "stars": 466,
+                "stars": 465,
                 "topics": [
                   "source-separation",
                   "speaker-diarization",
@@ -1608,7 +1608,7 @@
                 "open_issues": 8,
                 "owner": "JorisCos",
                 "repo": "LibriMix",
-                "stars": 511,
+                "stars": 510,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:23:15.791Z"
@@ -1650,7 +1650,7 @@
                 "open_issues": 7,
                 "owner": "yufan-aslp",
                 "repo": "AliMeeting",
-                "stars": 144,
+                "stars": 143,
                 "topics": [
                   "aishell-4",
                   "alimeeting",
@@ -1886,7 +1886,7 @@
             "open_issues": 27,
             "owner": "jim-schwoebel",
             "repo": "voice_datasets",
-            "stars": 2248,
+            "stars": 2249,
             "topics": [
               "audio-dataset",
               "audio-datasets",
@@ -1926,7 +1926,7 @@
             "open_issues": 13,
             "owner": "wq2012",
             "repo": "awesome-diarization",
-            "stars": 1917,
+            "stars": 1916,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1944,7 +1944,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T04:16:23.460Z",
+    "last_updated": "2026-12-03T08:54:24.994Z",
     "original_repository_info": {
       "archived": false,
       "description": "Some comprehensive papers about speaker diarization",
